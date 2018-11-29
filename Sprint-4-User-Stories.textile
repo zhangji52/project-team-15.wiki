@@ -1,0 +1,1 @@
+- As a user, I would like to see more elements implemented in the game, like ship types and fancy models. Various types of     Ships can be chosen, the way they attacks should be more powerful like a penetrating Laser, so that the visual experience in the game will be better.
